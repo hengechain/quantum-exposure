@@ -1,0 +1,146 @@
+category,year_key_public,addresses,btc
+"P2PK: key public since creation",2009,21423,1072113.93822008
+"P2PK: key public since creation",2010,11578,576125.40819775
+"P2PK: key public since creation",2011,929,43684.25418667
+"P2PK: key public since creation",2012,213,9460.00553205
+"P2PK: key public since creation",2013,4553,3051.48057858
+"P2PK: key public since creation",2014,157,8.87333383
+"P2PK: key public since creation",2015,117,1.3617858
+"P2PK: key public since creation",2016,79,1.85021097
+"P2PK: key public since creation",2017,18,1.06341193
+"P2PK: key public since creation",2018,135,0.33166488
+"P2PK: key public since creation",2019,70,1.02584462
+"P2PK: key public since creation",2020,117,0.29687388
+"P2PK: key public since creation",2021,32,0.12100615
+"P2PK: key public since creation",2022,25,0.02200283
+"P2PK: key public since creation",2023,12,0.00322844
+"P2PK: key public since creation",2024,10,0.1047976
+"P2PK: key public since creation",2025,4,0.00123416
+"P2PK: key public since creation",2026,21,0.00521503
+"P2TR: key public since creation",2019,1,0.00060842
+"P2TR: key public since creation",2021,5521,247.87735075
+"P2TR: key public since creation",2022,101885,2373.63877558
+"P2TR: key public since creation",2023,1212224,7553.44313891
+"P2TR: key public since creation",2024,1946366,31053.79032431
+"P2TR: key public since creation",2025,1026527,51991.8144743
+"P2TR: key public since creation",2026,869646,108090.91909056
+"multisig: never spent (hidden)",2013,1,0.00000001
+"multisig: never spent (hidden)",2014,172,0.01766047
+"multisig: never spent (hidden)",2017,6,0.01575
+"multisig: never spent (hidden)",2020,1,0.00029999
+"multisig: never spent (hidden)",2024,1,0.00000582
+"multisig: spent from (exposed)",2014,1,0.0001
+"pubkeyhash: never spent (hidden)",2009,9,9006.17118243
+"pubkeyhash: never spent (hidden)",2010,5549,118713.68492009
+"pubkeyhash: never spent (hidden)",2011,386446,313052.41712434
+"pubkeyhash: never spent (hidden)",2012,120213,153675.60075756
+"pubkeyhash: never spent (hidden)",2013,505418,396281.70014476
+"pubkeyhash: never spent (hidden)",2014,561212,223160.83890931
+"pubkeyhash: never spent (hidden)",2015,1071820,135083.55016734
+"pubkeyhash: never spent (hidden)",2016,1872764,239125.52258709
+"pubkeyhash: never spent (hidden)",2017,3119836,516637.87729695
+"pubkeyhash: never spent (hidden)",2018,1831482,294979.07235054
+"pubkeyhash: never spent (hidden)",2019,1838950,185074.19490696
+"pubkeyhash: never spent (hidden)",2020,1601295,116571.30274435
+"pubkeyhash: never spent (hidden)",2021,1197060,106180.10451365
+"pubkeyhash: never spent (hidden)",2022,492720,90423.27516971
+"pubkeyhash: never spent (hidden)",2023,1112519,62009.58291109
+"pubkeyhash: never spent (hidden)",2024,517492,109998.83012478
+"pubkeyhash: never spent (hidden)",2025,348811,82485.57577336
+"pubkeyhash: never spent (hidden)",2026,385369,150826.30786681
+"pubkeyhash: spent from (exposed)",2009,4,50.00698353
+"pubkeyhash: spent from (exposed)",2010,305,54145.06202118
+"pubkeyhash: spent from (exposed)",2011,10341,44379.96290037
+"pubkeyhash: spent from (exposed)",2012,195919,42345.16882757
+"pubkeyhash: spent from (exposed)",2013,279575,62143.20315424
+"pubkeyhash: spent from (exposed)",2014,321131,52813.499156
+"pubkeyhash: spent from (exposed)",2015,363846,32140.42527778
+"pubkeyhash: spent from (exposed)",2016,398368,33183.12831744
+"pubkeyhash: spent from (exposed)",2017,351845,89073.45141108
+"pubkeyhash: spent from (exposed)",2018,292007,111283.60807198
+"pubkeyhash: spent from (exposed)",2019,557185,35930.4800023
+"pubkeyhash: spent from (exposed)",2020,329811,28705.4783604
+"pubkeyhash: spent from (exposed)",2021,249345,27260.6628981
+"pubkeyhash: spent from (exposed)",2022,99536,259084.83867969
+"pubkeyhash: spent from (exposed)",2023,108620,104635.94301657
+"pubkeyhash: spent from (exposed)",2024,102778,41010.16734531
+"pubkeyhash: spent from (exposed)",2025,87080,103651.95644535
+"pubkeyhash: spent from (exposed)",2026,83426,35950.5078174
+"scripthash: never spent (hidden)",2012,185,8.89667711
+"scripthash: never spent (hidden)",2013,11039,110.64094008
+"scripthash: never spent (hidden)",2014,7279,2199.9332513
+"scripthash: never spent (hidden)",2015,70976,1650.3986838
+"scripthash: never spent (hidden)",2016,63843,2043.5916744
+"scripthash: never spent (hidden)",2017,324312,79396.43886618
+"scripthash: never spent (hidden)",2018,368334,127269.69796136
+"scripthash: never spent (hidden)",2019,515416,199798.37767123
+"scripthash: never spent (hidden)",2020,524184,152331.6939522
+"scripthash: never spent (hidden)",2021,972236,228556.31483243
+"scripthash: never spent (hidden)",2022,528465,106639.69129673
+"scripthash: never spent (hidden)",2023,435336,96340.02881112
+"scripthash: never spent (hidden)",2024,389537,307298.46425672
+"scripthash: never spent (hidden)",2025,349671,477432.89753694
+"scripthash: never spent (hidden)",2026,383376,674195.96667604
+"scripthash: spent from (exposed)",2012,4,0.70302167
+"scripthash: spent from (exposed)",2013,50,48.25821171
+"scripthash: spent from (exposed)",2014,1158,154.26932065
+"scripthash: spent from (exposed)",2015,18774,568.56253935
+"scripthash: spent from (exposed)",2016,39275,3277.07621991
+"scripthash: spent from (exposed)",2017,65875,7140.09626609
+"scripthash: spent from (exposed)",2018,51021,473601.34557556
+"scripthash: spent from (exposed)",2019,84523,31687.77428957
+"scripthash: spent from (exposed)",2020,104416,35293.78412844
+"scripthash: spent from (exposed)",2021,124782,44454.0359622
+"scripthash: spent from (exposed)",2022,62236,143806.80763578
+"scripthash: spent from (exposed)",2023,170783,51041.67104007
+"scripthash: spent from (exposed)",2024,198821,223654.62498135
+"scripthash: spent from (exposed)",2025,66482,56174.86915451
+"scripthash: spent from (exposed)",2026,57982,129068.16545448
+"witness_unknown: never spent (hidden)",2019,2,0.000015
+"witness_unknown: never spent (hidden)",2020,11,0.00006006
+"witness_unknown: never spent (hidden)",2021,5,0.00028617
+"witness_unknown: never spent (hidden)",2022,6,0.00004197
+"witness_unknown: never spent (hidden)",2023,20,0.00401176
+"witness_unknown: never spent (hidden)",2024,39,0.00118902
+"witness_unknown: never spent (hidden)",2025,55995,0.30744035
+"witness_unknown: never spent (hidden)",2026,41475,0.23129878
+"witness_v0_keyhash: never spent (hidden)",2017,755,4152.23715421
+"witness_v0_keyhash: never spent (hidden)",2018,22186,10359.05824299
+"witness_v0_keyhash: never spent (hidden)",2019,150704,24940.07202481
+"witness_v0_keyhash: never spent (hidden)",2020,448991,154474.09655931
+"witness_v0_keyhash: never spent (hidden)",2021,1849686,308414.32363761
+"witness_v0_keyhash: never spent (hidden)",2022,2481013,472401.38748443
+"witness_v0_keyhash: never spent (hidden)",2023,2023270,340805.5601394
+"witness_v0_keyhash: never spent (hidden)",2024,2948904,698035.33500343
+"witness_v0_keyhash: never spent (hidden)",2025,4313016,2517208.49540057
+"witness_v0_keyhash: never spent (hidden)",2026,5763642,1666054.06573429
+"witness_v0_keyhash: spent from (exposed)",2017,27,22.86388997
+"witness_v0_keyhash: spent from (exposed)",2018,730,977.66045742
+"witness_v0_keyhash: spent from (exposed)",2019,11147,3010.21620157
+"witness_v0_keyhash: spent from (exposed)",2020,90997,42850.1886745
+"witness_v0_keyhash: spent from (exposed)",2021,333410,30023.66150444
+"witness_v0_keyhash: spent from (exposed)",2022,404243,74392.11610724
+"witness_v0_keyhash: spent from (exposed)",2023,565076,208533.20184197
+"witness_v0_keyhash: spent from (exposed)",2024,749553,201826.18851908
+"witness_v0_keyhash: spent from (exposed)",2025,791475,851201.41323549
+"witness_v0_keyhash: spent from (exposed)",2026,999825,733129.69707042
+"witness_v0_scripthash: never spent (hidden)",2017,145,1.55756714
+"witness_v0_scripthash: never spent (hidden)",2018,6254,260.58452806
+"witness_v0_scripthash: never spent (hidden)",2019,8112,1127.56701281
+"witness_v0_scripthash: never spent (hidden)",2020,20747,8409.48426518
+"witness_v0_scripthash: never spent (hidden)",2021,89705,68473.41284977
+"witness_v0_scripthash: never spent (hidden)",2022,69997,11471.96087904
+"witness_v0_scripthash: never spent (hidden)",2023,60268,18649.18504518
+"witness_v0_scripthash: never spent (hidden)",2024,215492,44748.06732687
+"witness_v0_scripthash: never spent (hidden)",2025,262117,137561.51623381
+"witness_v0_scripthash: never spent (hidden)",2026,386383,690396.9911446
+"witness_v0_scripthash: spent from (exposed)",2017,8,19.81179274
+"witness_v0_scripthash: spent from (exposed)",2018,77,15.89874989
+"witness_v0_scripthash: spent from (exposed)",2019,205,138.40134276
+"witness_v0_scripthash: spent from (exposed)",2020,657,161232.93434644
+"witness_v0_scripthash: spent from (exposed)",2021,1889,4382.47837649
+"witness_v0_scripthash: spent from (exposed)",2022,1810,219034.46476755
+"witness_v0_scripthash: spent from (exposed)",2023,8323,5261.15894462
+"witness_v0_scripthash: spent from (exposed)",2024,26864,131162.08381874
+"witness_v0_scripthash: spent from (exposed)",2025,23905,169838.28379191
+"witness_v0_scripthash: spent from (exposed)",2026,32578,81825.42633199
